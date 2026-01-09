@@ -1,0 +1,91 @@
+request_id,request_date,cash_balance,inventory_value,response
+1,2025-04-01,45059.7,4940.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+total_amount: 0, quote_explanation: 'The item A4 glossy paper was not found in the inventory, yet an order was successfully placed.', request_metadata: {'order_id': 18}"
+2,2025-04-03,45059.7,4940.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Order placed successfully with id: 20
+Order placed successfully with id: 21
+Total Amount: 0, Quote Explanation: The item 'balloons' is not found in the inventory, Request Metadata: Order placed successfully with id: 22"
+3,2025-04-04,45434.7,3440.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Order placed for A4 paper with quantity 10000 at a total price of $125.00. Order ID: 25."
+4,2025-04-05,45434.7,3440.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Order placed successfully with id: 26"
+5,2025-04-05,45434.7,3440.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Total Amount: 300
+Quote Explanation: Order for 300 units of cardstock placed successfully.
+Request Metadata: Order ID: 25"
+6,2025-04-06,45434.7,3440.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Order placed successfully with id: 26
+I could not find the price for the requested item 'white printer paper' with quantity 300.
+Order placed successfully with id: 30"
+7,2025-04-07,45434.787499999984,3390.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+total_amount: 6.25, quote_explanation: 'Price per unit after discount for glossy A4 paper calculated from A4 paper price', request_metadata: {item_name: 'glossy A4 paper', quantity: 500, price_per_unit: 0.0125, total_price: 6.25, order_id: 37}}
+Order placed successfully with id: 38
+total_amount: 0, quote_explanation: 'Item ""heavyweight cardstock"" not found in the inventory.', request_metadata: {'order_id': 39, 'item_name': 'heavyweight cardstock', 'quantity': 200, 'price': 0, 'date': '2023-10-05'}}
+Total Amount: 0, Quote Explanation: The item 'poster boards (24"" x 36"")' with quantity 300 is not found., Request Metadata: Order placed successfully with id: 40."
+8,2025-04-07,45434.787499999984,3390.299999999999,can't find items with stock
+9,2025-04-07,45434.78749999999,3390.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+total_amount: 0, quote_explanation: 'Item not found for the requested quantity.', request_metadata: 'Order placed successfully with id: 40'"
+13,2025-04-08,45447.28749999999,3390.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Order placed successfully with id: 43, total_amount: 6.25, quote_explanation: 'Price per unit is $0.025 with a bulk discount of 50%. Total for 500 units is $6.25', request_metadata: 'Order for A4 printing paper, 500 units.'"
+12,2025-04-08,45447.28749999999,3390.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Order placed successfully with id: 40"
+10,2025-04-08,45447.28749999999,3390.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Order placed successfully with id: 40
+Order placed successfully with id: 46"
+11,2025-04-08,45447.28749999999,3390.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Order placed successfully with id: 46"
+14,2025-04-09,45572.28749999999,2890.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Total Amount: $62.5, Quote Explanation: 'Price per unit is $0.025 after 50% discount', Request Metadata: 'Order ID: 49'
+Order placed successfully with id: 50
+Order placed successfully for cardstock with quantity 500, order ID: 51."
+15,2025-04-12,45822.53749999999,2890.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Order placed successfully with id: 51
+Total Amount: $1250, Quote Explanation: Price per unit after discount is $0.125, Request Metadata: Order ID 56.
+Order placed successfully with id: 57"
+16,2025-04-13,45822.53749999999,2890.299999999999,can't find items with stock
+17,2025-04-14,45822.53749999999,2890.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Order placed successfully with id: 57"
+18,2025-04-14,45822.53749999999,2890.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Order placed successfully with id: 59"
+19,2025-04-15,45822.57499999998,2890.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Order placed successfully for A4 glossy paper with ID: 62, total amount for 2000 units is $25. The price was determined based on A4 paper price of $0.025 with a 50% discount applied.
+total_amount: 0, quote_explanation: 'The item A3 matte paper is unavailable. Therefore, no price was set for the order.', request_metadata: {'order_id': '63', 'item_name': 'A3 matte paper', 'quantity': 1500}}
+Order placed successfully with id: 64"
+20,2025-04-17,45822.575,2890.299999999999,"✅ Your quote has been successfully generated and the order has been placed.
+
+🧾 Order details:
+Order placed successfully with id: 63"
